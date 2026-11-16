@@ -48,6 +48,14 @@ To run:
 - with a venv either create a venv and `pip install vip-client`
 - with uv: `uv add --script *.py vip-client` and `uv run *.py`
 
+To get pipeline information:
+
+```
+uv run --with vip-client python
+VipSession.init()
+VipSession.show_pipeline("BasicGrep/0.2")
+```
+
 [See the dedicated documentation page](doc/vipsession.md).
 
 The basic steps can also be learnt through a dedicated [tutorial](examples/tutorials/demo-vipsession.ipynb) available on Binder:
